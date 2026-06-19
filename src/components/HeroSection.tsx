@@ -24,8 +24,8 @@ export default function HeroSection() {
 
       <div className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-8 py-6">
         <h1
-          className="text-foreground text-3xl tracking-tight"
-          style={{ fontFamily: "'Instrument Serif', serif" }}
+          className="text-3xl tracking-tight"
+          style={{ fontFamily: "'Instrument Serif', serif", color: "hsl(0 0% 100%)" }}
         >
           Velorah<sup className="text-xs">®</sup>
         </h1>
@@ -51,7 +51,7 @@ export default function HeroSection() {
         </button>
       </div>
 
-      <div className="relative z-10 flex flex-col items-center px-6 pb-40 pt-32 text-center">
+      <div className="relative z-10 mx-auto flex max-w-7xl flex-col items-center px-6 pb-40 pt-32 text-center">
         <h1
           className="animate-fade-rise max-w-7xl text-5xl leading-[0.95] tracking-[-2.46px] font-normal sm:text-7xl md:text-8xl"
           style={{ fontFamily: "'Instrument Serif', serif" }}

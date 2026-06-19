@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:opsz@17..45&family=Inter:wght@400;500&display=swap');
+
 @import "tailwindcss";
 
 :root {
@@ -40,9 +42,16 @@
 
 body {
   font-family: var(--font-body);
-  background-color: hsl(var(--background));
+  background-color: hsl(201 100% 13%);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #D7E2EA 0%, #82929C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 @keyframes fade-rise {
